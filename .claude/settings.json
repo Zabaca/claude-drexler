@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run ${CLAUDE_PLUGIN_ROOT}/cli/index.ts *)",
+      "Bash(bun run drexler *)",
+      "Bash(bun install)"
+    ]
+  }
+}

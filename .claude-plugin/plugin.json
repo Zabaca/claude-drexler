@@ -1,0 +1,16 @@
+{
+  "name": "claude-drexler",
+  "version": "0.1.0",
+  "description": "Financial research agent. Analyze stocks, run DCF valuations, compare companies, and review earnings using real-time financial data.",
+  "author": {
+    "name": "zabaca"
+  },
+  "keywords": ["finance", "stocks", "valuation", "dcf", "earnings", "financial-analysis"],
+  "commands": [
+    "./commands/dcf-valuation.md",
+    "./commands/deep-dive.md",
+    "./commands/earnings-review.md",
+    "./commands/compare.md"
+  ],
+  "hooks": "./hooks.json"
+}

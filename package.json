@@ -1,0 +1,14 @@
+{
+  "name": "claude-drexler",
+  "version": "0.1.0",
+  "description": "Financial research agent for Claude Code",
+  "scripts": {
+    "drexler": "bun cli/index.ts"
+  },
+  "dependencies": {
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

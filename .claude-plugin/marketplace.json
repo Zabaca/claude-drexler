@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-drexler",
+  "description": "Financial research plugins for Claude Code",
+  "owner": {
+    "name": "zabaca"
+  },
+  "plugins": [
+    {
+      "name": "claude-drexler",
+      "description": "Financial research agent. Analyze stocks, run DCF valuations, compare companies, and review earnings using real-time financial data.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}
